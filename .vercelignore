@@ -1,0 +1,6 @@
+python/
+scripts/
+exports/
+docs/
+*.py
+.git/

@@ -1,0 +1,502 @@
+{
+ "meta": {
+  "title": "Peenya RepairDesk",
+  "subtitle": "A Project Manager case study",
+  "author": "Payaswini N",
+  "role": "Project Manager",
+  "source_page": "https://razorpay.com/m/fix-my-itch/",
+  "itch": "Why do factory owners wait days for industrial repair technicians?",
+  "itch_score": 78.5,
+  "generated": "2026-12-08",
+  "synthetic_note": "SYNTHETIC data for a portfolio case study",
+  "phases": [
+   {
+    "id": "1",
+    "name": "Project Management",
+    "colour": "#A99BF0"
+   },
+   {
+    "id": "2",
+    "name": "Discovery & Demand",
+    "colour": "#F9D65C"
+   },
+   {
+    "id": "3",
+    "name": "Technician Network",
+    "colour": "#BDEFD5"
+   },
+   {
+    "id": "4",
+    "name": "Dispatch Platform",
+    "colour": "#6FA8F5"
+   },
+   {
+    "id": "5",
+    "name": "Spares & Partners",
+    "colour": "#F7A8D8"
+   },
+   {
+    "id": "6",
+    "name": "Pilot Launch & Ops",
+    "colour": "#FF9F68"
+   },
+   {
+    "id": "7",
+    "name": "Evaluation & Handover",
+    "colour": "#DFFF3A"
+   }
+  ]
+ },
+ "charter": {
+  "name": "Peenya RepairDesk: 16-week on-call repair pilot",
+  "problem": "Small factories in Peenya often wait a day or more for an industrial repair technician when a CNC machine, compressor or hydraulic press breaks down. Fix My Itch (Razorpay) lists 'Why do factory owners wait days for industrial repair technicians?' with an Itch Score of 78.5.",
+  "objective": "Launch and prove a verified, on-call industrial repair network for 60 MSME factories across Peenya Industrial Area Phases 1-4, with a technician on site within 4 hours.",
+  "sponsor": "Industry-association MSME council (hypothetical sponsor)",
+  "pm": "Payaswini N",
+  "start": "2026-10-05",
+  "end": "2027-01-22",
+  "success": [
+   "Median wait for a technician <= 4 h (baseline 31 h)",
+   "First-time-fix rate >= 75%",
+   "60 factories onboarded, >= 50% book twice",
+   "Delivered within total budget incl. 10% contingency",
+   "Zero lost-time safety incidents"
+  ],
+  "in_scope": [
+   "Peenya Phases 1-4, MSMEs with < 250 workers",
+   "5 machine families: CNC/VMC, air compressors, hydraulics, motors & VFDs, injection moulding",
+   "Technician recruitment, verification, safety training, kits & insurance",
+   "WhatsApp booking, dispatch console, digital job card, UPI payments",
+   "Spare-parts dealer tie-ups and a fast-moving parts float",
+   "KPI evaluation and go/no-go business case"
+  ],
+  "out_scope": [
+   "Machine sales or rentals",
+   "Predictive-maintenance sensors / IoT",
+   "Other industrial areas (Bommasandra, Jigani) until Gate 3",
+   "In-warranty OEM repairs (routed to OEM)",
+   "Native mobile apps (WhatsApp + web only)"
+  ],
+  "assumptions": [
+   "Factories will pay a visit fee + hourly rate",
+   "ITIs and ex-OEM engineers supply enough technicians",
+   "WhatsApp Business API approval within 2 weeks"
+  ],
+  "constraints": [
+   "16 weeks",
+   "Total budget Rs 31.41 lakh incl. contingency",
+   "Team of 6 + contract developer",
+   "Phase 3-4 gated on Gate 2 evidence"
+  ],
+  "synthetic": "SYNTHETIC data for a portfolio case study"
+ },
+ "status": {
+  "as_of": "2026-12-04",
+  "week": 9,
+  "total_weeks": 16,
+  "overall": "Amber",
+  "rag": {
+   "Schedule": "Amber",
+   "Budget": "Green",
+   "Scope": "Green",
+   "Risk": "Amber",
+   "Quality": "Green"
+  },
+  "summary": "Discovery, pricing and recruiting are done. The dispatch console and job card are about a sprint behind, so UAT moves from week 10 to week 11 unless the contract developer joins by 9 Dec.",
+  "highlights": [
+   "40 technicians shortlisted, 36 verified and 32 safety-trained",
+   "6 spare-parts dealer MoUs signed, 2-hour parts delivery agreed",
+   "WhatsApp booking bot live in sandbox; median booking time 48 seconds in tests",
+   "27 of 60 pilot factories signed"
+  ],
+  "lowlights": [
+   "Dispatch console at 85% vs 100% planned (R09)",
+   "Job card + UPI links at 60-70% vs 100% planned",
+   "Night-shift technician cover thin (R01 trending up)"
+  ],
+  "decisions": [
+   "Approve Rs 1.2 lakh from contingency for a 3-week contract developer",
+   "Confirm soft launch on 14 Dec or 21 Dec"
+  ],
+  "next_two_weeks": [
+   "Finish job card + payments (RD-117, RD-118)",
+   "UAT with 8 factories",
+   "Train batch 2 on LOTO",
+   "Onboard factories 28-45"
+  ]
+ },
+ "evm": {
+  "BAC": 2855000,
+  "PV": 1954000,
+  "EV": 1790000,
+  "AC": 1818610,
+  "SV": -164000,
+  "CV": -28610,
+  "SPI": 0.92,
+  "CPI": 0.98,
+  "EAC": 2900632,
+  "ETC": 1082022,
+  "VAC": -45632,
+  "contingency": 286000.0,
+  "total_budget": 3141000.0
+ },
+ "kpis": [
+  {
+   "name": "Median wait for a technician",
+   "baseline": "31 h",
+   "target": "<= 4 h",
+   "current": "3.6 h (12 dry-run call-outs)",
+   "unit": "hours"
+  },
+  {
+   "name": "First-time-fix rate",
+   "baseline": "n/a",
+   "target": ">= 75%",
+   "current": "78% (dry run)",
+   "unit": "%"
+  },
+  {
+   "name": "Factories onboarded",
+   "baseline": "0",
+   "target": "60",
+   "current": "27",
+   "unit": "count"
+  },
+  {
+   "name": "Verified technicians",
+   "baseline": "0",
+   "target": "40",
+   "current": "36",
+   "unit": "count"
+  },
+  {
+   "name": "Owner NPS",
+   "baseline": "n/a",
+   "target": ">= 40",
+   "current": "measure after launch",
+   "unit": "score"
+  }
+ ],
+ "budget": [
+  {
+   "phase": "1",
+   "name": "Project Management",
+   "colour": "#A99BF0",
+   "budget_inr": 275000,
+   "planned_to_date_inr": 161000,
+   "earned_to_date_inr": 164000,
+   "actual_to_date_inr": 162750
+  },
+  {
+   "phase": "2",
+   "name": "Discovery & Demand",
+   "colour": "#F9D65C",
+   "budget_inr": 190000,
+   "planned_to_date_inr": 190000,
+   "earned_to_date_inr": 190000,
+   "actual_to_date_inr": 191000
+  },
+  {
+   "phase": "3",
+   "name": "Technician Network",
+   "colour": "#BDEFD5",
+   "budget_inr": 720000,
+   "planned_to_date_inr": 705000,
+   "earned_to_date_inr": 663000,
+   "actual_to_date_inr": 656960
+  },
+  {
+   "phase": "4",
+   "name": "Dispatch Platform",
+   "colour": "#6FA8F5",
+   "budget_inr": 670000,
+   "planned_to_date_inr": 630000,
+   "earned_to_date_inr": 529000,
+   "actual_to_date_inr": 563900
+  },
+  {
+   "phase": "5",
+   "name": "Spares & Partners",
+   "colour": "#F7A8D8",
+   "budget_inr": 390000,
+   "planned_to_date_inr": 220000,
+   "earned_to_date_inr": 190000,
+   "actual_to_date_inr": 190000
+  },
+  {
+   "phase": "6",
+   "name": "Pilot Launch & Ops",
+   "colour": "#FF9F68",
+   "budget_inr": 490000,
+   "planned_to_date_inr": 48000,
+   "earned_to_date_inr": 54000,
+   "actual_to_date_inr": 54000
+  },
+  {
+   "phase": "7",
+   "name": "Evaluation & Handover",
+   "colour": "#DFFF3A",
+   "budget_inr": 120000,
+   "planned_to_date_inr": 0,
+   "earned_to_date_inr": 0,
+   "actual_to_date_inr": 0
+  },
+  {
+   "phase": "R",
+   "name": "Contingency reserve (10%)",
+   "colour": "#E9E6F7",
+   "budget_inr": 286000.0,
+   "planned_to_date_inr": 0,
+   "earned_to_date_inr": 0,
+   "actual_to_date_inr": 0
+  }
+ ],
+ "stakeholders": [
+  {
+   "name": "Steering sponsor (industry-association MSME council)",
+   "power": 5,
+   "interest": 4,
+   "quadrant": "Manage closely",
+   "needs": "Funding, stage-gate decisions",
+   "channel": "Steering committee + weekly status email",
+   "cadence": "Monthly / weekly"
+  },
+  {
+   "name": "Pilot factory advisory panel (6 owners)",
+   "power": 4,
+   "interest": 5,
+   "quadrant": "Manage closely",
+   "needs": "Faster repairs, fair prices",
+   "channel": "Sprint review demo + WhatsApp group",
+   "cadence": "Fortnightly"
+  },
+  {
+   "name": "60 pilot factory owners",
+   "power": 3,
+   "interest": 5,
+   "quadrant": "Keep informed",
+   "needs": "Reliable call-outs, transparent bills",
+   "channel": "WhatsApp broadcast (English/Kannada)",
+   "cadence": "Weekly"
+  },
+  {
+   "name": "Plant maintenance supervisors",
+   "power": 2,
+   "interest": 5,
+   "quadrant": "Keep informed",
+   "needs": "Easy booking, job history",
+   "channel": "Onboarding session + booking bot",
+   "cadence": "On onboarding + monthly"
+  },
+  {
+   "name": "Verified technicians (40)",
+   "power": 2,
+   "interest": 5,
+   "quadrant": "Keep informed",
+   "needs": "Steady earnings, safety, respect",
+   "channel": "Weekly huddle at hub (Kannada/Hindi)",
+   "cadence": "Weekly"
+  },
+  {
+   "name": "Spare-parts dealers",
+   "power": 3,
+   "interest": 3,
+   "quadrant": "Keep satisfied",
+   "needs": "Volume, quick payment",
+   "channel": "Dealer call",
+   "cadence": "Fortnightly"
+  },
+  {
+   "name": "OEM service partners",
+   "power": 4,
+   "interest": 2,
+   "quadrant": "Keep satisfied",
+   "needs": "Warranty protection, escalations",
+   "channel": "Escalation matrix + quarterly call",
+   "cadence": "Quarterly"
+  },
+  {
+   "name": "Peenya SIR / KIADB officials",
+   "power": 4,
+   "interest": 1,
+   "quadrant": "Keep satisfied",
+   "needs": "Cluster competitiveness",
+   "channel": "Briefing note",
+   "cadence": "At gates"
+  },
+  {
+   "name": "Govt ITIs (placement cells)",
+   "power": 2,
+   "interest": 3,
+   "quadrant": "Monitor",
+   "needs": "Placements for apprentices",
+   "channel": "Email + campus visit",
+   "cadence": "Monthly"
+  },
+  {
+   "name": "Insurance partner",
+   "power": 3,
+   "interest": 2,
+   "quadrant": "Keep satisfied",
+   "needs": "Claims hygiene",
+   "channel": "Incident report",
+   "cadence": "Per incident"
+  }
+ ],
+ "comms": [
+  {
+   "event": "Daily ops stand-up",
+   "audience": "Core team",
+   "channel": "15-min huddle (war room / Meet)",
+   "cadence": "Daily 9:30 IST",
+   "owner": "Ops Lead",
+   "content": "Blockers, SLA misses"
+  },
+  {
+   "event": "Weekly status report",
+   "audience": "Sponsor, leads, panel",
+   "channel": "Email + tracker link",
+   "cadence": "Fridays 17:00 IST",
+   "owner": "PM",
+   "content": "RAG, EVM, risks, decisions"
+  },
+  {
+   "event": "Risk & issue review",
+   "audience": "PM + leads",
+   "channel": "30-min call",
+   "cadence": "Wednesdays",
+   "owner": "PM",
+   "content": "Top-5 risks, new issues"
+  },
+  {
+   "event": "Sprint review & demo",
+   "audience": "Panel, sponsor (optional)",
+   "channel": "Live demo",
+   "cadence": "Every 2nd Friday",
+   "owner": "Tech Lead",
+   "content": "Working increment"
+  },
+  {
+   "event": "Sprint retrospective",
+   "audience": "Core team",
+   "channel": "Workshop",
+   "cadence": "Every 2nd Friday",
+   "owner": "PM",
+   "content": "Start / stop / continue"
+  },
+  {
+   "event": "Steering committee",
+   "audience": "Sponsor + finance",
+   "channel": "Deck + decision log",
+   "cadence": "Monthly + stage gates",
+   "owner": "PM",
+   "content": "Gate decisions, budget"
+  },
+  {
+   "event": "Factory broadcast",
+   "audience": "60 factory owners",
+   "channel": "WhatsApp (English/Kannada)",
+   "cadence": "Weekly",
+   "owner": "Ops Lead",
+   "content": "Launch dates, how to book"
+  },
+  {
+   "event": "Technician huddle",
+   "audience": "40 technicians",
+   "channel": "In person at hub",
+   "cadence": "Weekly",
+   "owner": "Network Lead",
+   "content": "Safety, rota, earnings"
+  },
+  {
+   "event": "Sev-1 escalation",
+   "audience": "Sponsor, PM, Safety",
+   "channel": "Phone + incident form",
+   "cadence": "Within 2 hours",
+   "owner": "Safety Officer",
+   "content": "Incidents, outages"
+  }
+ ],
+ "sprints": [
+  {
+   "sprint": 1,
+   "name": "Kickoff & discovery",
+   "goal": "Charter signed, interview guide ready, 10 factory interviews done",
+   "start": "2026-10-05",
+   "end": "2026-10-16",
+   "committed_points": 21,
+   "completed_points": 21,
+   "state": "Done"
+  },
+  {
+   "sprint": 2,
+   "name": "Baseline & blueprint",
+   "goal": "Wait-time baseline, service blueprint, taxonomy",
+   "start": "2026-10-19",
+   "end": "2026-10-30",
+   "committed_points": 26,
+   "completed_points": 24,
+   "state": "Done"
+  },
+  {
+   "sprint": 3,
+   "name": "Price it & book it",
+   "goal": "Rate card + SLA tiers, WhatsApp booking v1, recruiting open",
+   "start": "2026-11-02",
+   "end": "2026-11-13",
+   "committed_points": 30,
+   "completed_points": 28,
+   "state": "Done"
+  },
+  {
+   "sprint": 4,
+   "name": "Verify & dispatch",
+   "goal": "Technician verification, dispatch console alpha, dealer MoUs",
+   "start": "2026-11-16",
+   "end": "2026-11-27",
+   "committed_points": 32,
+   "completed_points": 27,
+   "state": "Done"
+  },
+  {
+   "sprint": 5,
+   "name": "Job card & payments",
+   "goal": "Digital job card, UPI links, LOTO training (in progress)",
+   "start": "2026-11-30",
+   "end": "2026-12-11",
+   "committed_points": 30,
+   "completed_points": 14,
+   "state": "Active"
+  },
+  {
+   "sprint": 6,
+   "name": "UAT & soft launch",
+   "goal": "UAT with 8 factories, go-live Phase 1-2",
+   "start": "2026-12-14",
+   "end": "2026-12-25",
+   "committed_points": 30,
+   "completed_points": 0,
+   "state": "Planned"
+  },
+  {
+   "sprint": 7,
+   "name": "Scale & stabilise",
+   "goal": "Phase 3-4 coverage, war-room SLA dashboard",
+   "start": "2026-12-28",
+   "end": "2027-01-08",
+   "committed_points": 28,
+   "completed_points": 0,
+   "state": "Planned"
+  },
+  {
+   "sprint": 8,
+   "name": "Evaluate & hand over",
+   "goal": "KPI evaluation, go/no-go case, SOPs",
+   "start": "2027-01-11",
+   "end": "2027-01-22",
+   "committed_points": 24,
+   "completed_points": 0,
+   "state": "Planned"
+  }
+ ]
+}

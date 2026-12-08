@@ -1,0 +1,146 @@
+{
+ "roles": [
+  "Sponsor",
+  "PM",
+  "Ops Lead",
+  "Tech Lead",
+  "Network Lead",
+  "Finance",
+  "Safety Officer",
+  "Factory Panel"
+ ],
+ "rows": [
+  {
+   "activity": "Approve charter, budget & stage gates",
+   "Sponsor": "A",
+   "PM": "R",
+   "Ops Lead": "C",
+   "Tech Lead": "C",
+   "Network Lead": "C",
+   "Finance": "C",
+   "Safety Officer": "I",
+   "Factory Panel": "C"
+  },
+  {
+   "activity": "Factory interviews & baseline study",
+   "Sponsor": "I",
+   "PM": "A",
+   "Ops Lead": "R",
+   "Tech Lead": "I",
+   "Network Lead": "C",
+   "Finance": "I",
+   "Safety Officer": "I",
+   "Factory Panel": "C"
+  },
+  {
+   "activity": "Pricing, SLA & membership model",
+   "Sponsor": "A",
+   "PM": "C",
+   "Ops Lead": "C",
+   "Tech Lead": "I",
+   "Network Lead": "C",
+   "Finance": "R",
+   "Safety Officer": "I",
+   "Factory Panel": "C"
+  },
+  {
+   "activity": "Technician recruitment & verification",
+   "Sponsor": "I",
+   "PM": "A",
+   "Ops Lead": "C",
+   "Tech Lead": "I",
+   "Network Lead": "R",
+   "Finance": "I",
+   "Safety Officer": "C",
+   "Factory Panel": "I"
+  },
+  {
+   "activity": "Safety (LOTO) training & permit-to-work",
+   "Sponsor": "I",
+   "PM": "C",
+   "Ops Lead": "C",
+   "Tech Lead": "I",
+   "Network Lead": "C",
+   "Finance": "I",
+   "Safety Officer": "A/R",
+   "Factory Panel": "I"
+  },
+  {
+   "activity": "WhatsApp booking & dispatch console",
+   "Sponsor": "I",
+   "PM": "A",
+   "Ops Lead": "C",
+   "Tech Lead": "R",
+   "Network Lead": "C",
+   "Finance": "I",
+   "Safety Officer": "I",
+   "Factory Panel": "C"
+  },
+  {
+   "activity": "Payments, invoices & GST",
+   "Sponsor": "I",
+   "PM": "C",
+   "Ops Lead": "I",
+   "Tech Lead": "R",
+   "Network Lead": "I",
+   "Finance": "A",
+   "Safety Officer": "I",
+   "Factory Panel": "I"
+  },
+  {
+   "activity": "Spare-parts dealer & OEM agreements",
+   "Sponsor": "C",
+   "PM": "A",
+   "Ops Lead": "I",
+   "Tech Lead": "I",
+   "Network Lead": "R",
+   "Finance": "C",
+   "Safety Officer": "I",
+   "Factory Panel": "I"
+  },
+  {
+   "activity": "Factory onboarding (60 members)",
+   "Sponsor": "I",
+   "PM": "A",
+   "Ops Lead": "R",
+   "Tech Lead": "C",
+   "Network Lead": "I",
+   "Finance": "C",
+   "Safety Officer": "I",
+   "Factory Panel": "C"
+  },
+  {
+   "activity": "Daily SLA monitoring & escalations",
+   "Sponsor": "I",
+   "PM": "A",
+   "Ops Lead": "R",
+   "Tech Lead": "C",
+   "Network Lead": "C",
+   "Finance": "I",
+   "Safety Officer": "C",
+   "Factory Panel": "I"
+  },
+  {
+   "activity": "Weekly status report & risk review",
+   "Sponsor": "I",
+   "PM": "A/R",
+   "Ops Lead": "C",
+   "Tech Lead": "C",
+   "Network Lead": "C",
+   "Finance": "C",
+   "Safety Officer": "C",
+   "Factory Panel": "I"
+  },
+  {
+   "activity": "Go/no-go business case",
+   "Sponsor": "A",
+   "PM": "R",
+   "Ops Lead": "C",
+   "Tech Lead": "C",
+   "Network Lead": "C",
+   "Finance": "R",
+   "Safety Officer": "I",
+   "Factory Panel": "C"
+  }
+ ]
+}

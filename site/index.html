@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peenya RepairDesk · Project Manager case study by Payaswini N</title>
+<meta name="description" content="A 16-week project plan to get a verified repair technician to Peenya MSME factories within 4 hours: charter, WBS, Gantt, RACI, risk register, budget, sprints and a live tracker.">
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" id="nav" aria-label="Main">
+  <a class="brand" href="./"><i aria-hidden="true"></i>RepairDesk</a>
+  <a class="pill hide-sm" href="#charter">Charter</a>
+  <a class="pill hide-sm" href="#wbs">WBS</a>
+  <a class="pill hide-sm" href="#risks">Risks</a>
+  <a class="pill hide-sm" href="#budget">Budget</a>
+  <a class="pill hide-sm" href="#status">Status</a>
+  <a class="pill cta" href="tracker.html">Open tracker →</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="blob b3" aria-hidden="true"></div>
+  <canvas id="gears" aria-label="Interactive gears. Drag to spin them, move your cursor to make sparks." role="img"></canvas>
+  <div class="hud tl"><b>2026 Edition · Project No.005</b><br>Role: Project Manager<br>Peenya Ind. Area · 13.03°N 77.52°E</div>
+  <div class="hud tr">Directions:<br>1. Drag the big gear<br>2. Toss the stickers<br>3. Scroll to continue</div>
+  <div class="hud bl">Status <b id="hudStatus">week 9 / 16 · amber</b><br>SPI <b id="hudSpi">0.92</b> · CPI <b id="hudCpi">0.98</b></div>
+  <div class="hud br">Synthetic plan data<br>Real problem · cited sources</div>
+  <button class="sticker s1" type="button">4-hour SLA ⏱</button>
+  <button class="sticker s2" type="button">60 factories 🏭</button>
+  <button class="sticker s3" type="button">40 verified techs 🔧</button>
+  <button class="sticker s4" type="button">16 weeks ✦</button>
+  <svg class="mascot" viewBox="0 0 120 120" aria-hidden="true">
+    <g id="mascotGear"><path d="M60 8l8 12 14-4 2 14 14 4-4 14 12 8-12 8 4 14-14 4-2 14-14-4-8 12-8-12-14 4-2-14-14-4 4-14-12-8 12-8-4-14 14-4 2-14 14 4z" fill="#F9D65C" stroke="#16131F" stroke-width="3" stroke-linejoin="round"/></g>
+    <circle cx="46" cy="56" r="12" fill="#fff" stroke="#16131F" stroke-width="3"/><circle cx="74" cy="56" r="12" fill="#fff" stroke="#16131F" stroke-width="3"/>
+    <circle class="pupil" cx="46" cy="56" r="5" fill="#16131F"/><circle class="pupil" cx="74" cy="56" r="5" fill="#16131F"/>
+    <path d="M50 78q10 8 20 0" stroke="#16131F" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </svg>
+  <div class="wrap">
+    <p class="eyebrow reveal">A Project Manager case study · Payaswini N</p>
+    <h1 class="reveal" style="--i:1">Breakdowns shouldn’t wait <span class="serif">days.</span></h1>
+    <p class="lede reveal" style="--i:2">Peenya RepairDesk is a 16-week pilot plan to put a verified repair technician on a factory floor in Peenya within <b>4 hours</b> of a breakdown, planned end to end: charter, WBS, Gantt, RACI, risks, budget, sprints and a working tracker.</p>
+    <div class="ctas reveal" style="--i:3"><a class="btn alt" href="tracker.html">Open the live tracker <span class="arrow">→</span></a><a class="btn ghost" href="#itch">Read the story</a></div>
+  </div>
+  <a class="scroll-cue mono" href="#itch">Scroll to continue<span class="line" aria-hidden="true"></span></a>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="marq1"></div></div>
+
+<main id="main">
+<section class="sec" id="itch">
+  <div class="wrap">
+    <p class="eyebrow">01 · The itch</p>
+    <h2 class="h2 wipe">One broken machine can stop a <span class="serif">whole line</span></h2>
+    <div class="grid itch-grid">
+      <article class="card bg-coral reveal blobcard" style="color:#16131F">
+        <p class="mono">Fix My Itch · Razorpay · Itch Score 78.5</p>
+        <p class="quote">“Why do factory owners wait days for industrial repair technicians?”</p>
+        <p>Peenya has more than 13,000 small factories. When a CNC spindle, compressor or hydraulic press fails, many owners call around their contacts and wait. That stops a line, makes orders late, and gets them panic prices.</p>
+        <p class="src">Source: <a href="https://razorpay.com/m/fix-my-itch/" target="_blank" rel="noopener">razorpay.com/m/fix-my-itch</a> (B2B Services)</p>
+      </article>
+      <div class="grid kpis" id="kpis">
+        <article class="card kpi bg-sun reveal lift" style="--i:1"><div class="bubble">🏭</div><span class="num" data-count="13000" data-suffix="+">0</span><small>MSMEs in Peenya Industrial Area<br><span class="src"><a href="https://www.thehindu.com/news/cities/bangalore/peenya-industrial-area-notified-as-special-investment-region-industry-bodies-laud-move/article69682390.ece" target="_blank" rel="noopener">The Hindu, Jun 2025</a></span></small></article>
+        <article class="card kpi bg-mint reveal lift" style="--i:2"><div class="bubble">👷</div><span class="num" data-count="1" data-suffix="M+">0</span><small>people employed across the cluster<br><span class="src"><a href="https://m.economictimes.com/small-biz/sme-sector/from-pin-to-plane-everything-is-manufactured-in-peenya-the-inside-story-of-a-neglected-and-crumbling-industrial-hub/amp_articleshow/120713919.cms" target="_blank" rel="noopener">Economic Times, Apr 2025</a></span></small></article>
+        <article class="card kpi bg-lilac reveal lift" style="--i:3"><div class="bubble">💸</div><span class="num" data-count="150" data-prefix="$" data-suffix="k">0</span><small>top-end cost of one hour of downtime for SME manufacturers<br><span class="src"><a href="https://www.siemens.com/global/en/products/services/industrial-services/true-cost-of-downtime.html" target="_blank" rel="noopener">Siemens, True Cost of Downtime 2024</a></span></small></article>
+        <article class="card kpi bg-ink reveal lift" style="--i:4"><div class="bubble">⏳</div><span class="num" data-count="31" data-suffix=" h">0</span><small style="color:#e9e6f7">median wait for a technician in our 30 interviews <b>(synthetic baseline)</b>. Target: ≤ 4 h</small></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="charter" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">02 · Project charter & scope</p>
+    <h2 class="h2 wipe">The plan on <span class="serif">one page</span></h2>
+    <div class="grid bento" id="bento"></div>
+  </div>
+</section>
+
+<div class="marquee light" aria-hidden="true"><div class="track" id="marq2"></div></div>
+
+<section class="sec" id="wbs">
+  <div class="wrap">
+    <p class="eyebrow">03 · Work breakdown structure</p>
+    <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px">
+      <h2 class="h2 wipe" style="margin:0">7 phases. <span class="serif">34</span> work packages.</h2>
+      <div class="toggle" role="group" aria-label="WBS view" id="wbsToggle"><span class="ind" aria-hidden="true"></span><button aria-pressed="true" data-v="cards">Cards</button><button aria-pressed="false" data-v="tree">Tree</button></div>
+    </div>
+    <div id="wbsView"></div>
+  </div>
+</section>
+
+<section class="sec" id="timeline" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">04 · Timeline</p>
+    <h2 class="h2 wipe">16 weeks, <span class="serif">4 gates</span></h2>
+    <p class="lead reveal">Hybrid delivery: stage gates for money decisions, two-week sprints for the build and operations work. The coral line is the status date (4 Dec 2026). The full interactive Gantt is in the tracker.</p>
+    <div class="shot reveal" id="ganttShot">
+      <div class="bar"><i class="bg-coral"></i><i class="bg-sun"></i><i class="bg-mint"></i><span class="mono" style="margin-left:10px">tracker.html · gantt</span></div>
+      <div class="gantt-mini" id="ganttMini"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="raci" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">05 · RACI</p>
+    <h2 class="h2 wipe">Who does <span class="serif">what</span></h2>
+    <p class="lead reveal">Exactly one Accountable per row. Tap a role to light up its column.</p>
+    <div class="role-chips" id="roleChips" role="group" aria-label="Highlight a role"></div>
+    <div class="raci-wrap reveal"><table class="raci" id="raciTable"></table></div>
+  </div>
+</section>
+
+<section class="sec" id="risks" style="padding-top:0">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">06 · Risk register</p>
+      <h2 class="h2 wipe">Probability <span class="serif">×</span> impact</h2>
+      <p class="lead reveal">14 risks, scored 1-5 × 1-5 and reviewed every Wednesday. Tap a chip to read the response plan.</p>
+      <article class="card bg-haze reveal" id="riskDetail" aria-live="polite"><p class="mono">Select a risk</p><h3>R01 · Technician shortage</h3><p>Tap any chip in the heatmap.</p></article>
+    </div>
+    <div class="reveal" style="--i:1">
+      <div class="heat" id="heat" role="grid" aria-label="Risk heatmap"></div>
+      <p class="mono" style="text-align:center;margin-top:8px">Impact →   ·   ↑ Probability</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="budget" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">07 · Budget & earned value</p>
+    <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px;margin-bottom:28px">
+      <h2 class="h2 wipe" style="margin:0"><span id="budgetTotal">Rs 31.4 L</span> <span class="serif">all-in</span></h2>
+      <div class="toggle" role="group" aria-label="Budget view" id="budgetToggle"><span class="ind" aria-hidden="true"></span><button aria-pressed="true" data-v="phase">By phase</button><button aria-pressed="false" data-v="evm">EVM</button></div>
+    </div>
+    <div id="budgetView"></div>
+  </div>
+</section>
+
+<section class="sec" id="people" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">08 · Stakeholders & comms</p>
+    <h2 class="h2 wipe">Ten groups, <span class="serif">one rhythm</span></h2>
+    <div class="split">
+      <div class="reveal"><div class="pi" id="pi"></div><p class="mono" style="margin-top:10px">Power ↑ · Interest →</p></div>
+      <div class="raci-wrap reveal" style="--i:1"><table id="commsTable"></table></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sprints" style="padding-top:0">
+  <div class="wrap sticky-wrap">
+    <div class="stick">
+      <p class="eyebrow">09 · Agile sprint plan</p>
+      <h2 class="h2 wipe">8 sprints of <span class="serif">two weeks</span></h2>
+      <p class="lead reveal">35 Jira-style stories across 7 epics. Sprint 5 is active; sprint 4 lost 5 points to the dispatch console.</p>
+      <div class="card bg-lime reveal"><p class="mono">Velocity (story points done)</p><div class="vel" id="vel"></div></div>
+    </div>
+    <div id="sprintList"></div>
+  </div>
+</section>
+
+<section class="sec" id="status" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">10 · Status report</p>
+    <h2 class="h2 wipe">Week 9: <span class="serif" id="overall">amber</span></h2>
+    <div id="statusView"></div>
+  </div>
+</section>
+
+<section class="sec" id="downloads" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">11 · Take it with you</p>
+    <h2 class="h2 wipe">Excel, CSV & <span class="serif">docs</span></h2>
+    <div class="grid dl-grid reveal">
+      <a class="dl" href="downloads/peenya-repairdesk-project-plan.xlsx" download>Full plan workbook (.xlsx) <span>↓</span></a>
+      <a class="dl" href="downloads/wbs.csv" download>WBS (.csv) <span>↓</span></a>
+      <a class="dl" href="downloads/raci.csv" download>RACI (.csv) <span>↓</span></a>
+      <a class="dl" href="downloads/risk-register.csv" download>Risk register (.csv) <span>↓</span></a>
+      <a class="dl" href="downloads/backlog.csv" download>Jira backlog (.csv) <span>↓</span></a>
+      <a class="dl" href="https://github.com/payaswini126/peenya-repair-desk-project-plan/tree/main/docs" target="_blank" rel="noopener">All 10 documents (GitHub) <span>↗</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="mono" style="color:var(--lime)">Peenya RepairDesk · Project No.005</p>
+    <p class="footer-big">Plan it. Ship it. <span class="serif" style="color:var(--gum)">Fix it.</span></p>
+    <p style="max-width:70ch;margin-top:24px">By <b>Payaswini N</b>, Bengaluru. Problem from <a href="https://razorpay.com/m/fix-my-itch/" target="_blank" rel="noopener">Razorpay Fix My Itch</a>; market facts from The Hindu, Economic Times and Siemens (links in the README). <b>All project figures (costs, progress, backlog, baseline wait time) are synthetic</b>, made for this case study. The sponsor is hypothetical.</p>
+    <p><a href="https://github.com/payaswini126/peenya-repair-desk-project-plan" target="_blank" rel="noopener">GitHub repo</a> · <a href="https://payaswini-portfolio-seven.vercel.app/" target="_blank" rel="noopener">Portfolio</a> · <a href="tracker.html">Tracker</a></p>
+  </div>
+</footer>
+<div class="tip" id="tip" role="tooltip"></div>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="common.js" defer></script>
+<script src="index.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tracker · Peenya RepairDesk (Kanban, Gantt, risk heatmap)</title>
+<meta name="description" content="Interactive project tracker for the Peenya RepairDesk pilot: Kanban board, Gantt chart, risk heatmap and Jira-style backlog.">
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="tracker.css">
+</head>
+<body class="trk">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" id="nav" aria-label="Main">
+  <a class="brand" href="./"><i aria-hidden="true"></i>RepairDesk</a>
+  <a class="pill hide-sm" href="./#charter">Plan</a>
+  <a class="pill hide-sm" href="./#status">Status</a>
+  <a class="pill" href="tracker.html" aria-current="page">Tracker</a>
+</nav>
+<main id="main" class="wrap" style="padding-top:110px">
+  <header class="trk-head">
+    <div>
+      <p class="eyebrow">Live tracker · status date <span id="asOf">2026-12-04</span> · synthetic data</p>
+      <h1 class="trk-title">Peenya RepairDesk <span class="serif">tracker</span></h1>
+    </div>
+    <div class="trk-kpis" id="trkKpis"></div>
+  </header>
+  <div class="tabbar">
+    <div class="toggle" role="tablist" aria-label="Tracker views" id="tabs">
+      <span class="ind" aria-hidden="true"></span>
+      <button role="tab" id="t-kanban" aria-controls="p-kanban" aria-selected="true" data-v="kanban">Kanban</button>
+      <button role="tab" id="t-gantt" aria-controls="p-gantt" aria-selected="false" data-v="gantt">Gantt</button>
+      <button role="tab" id="t-risks" aria-controls="p-risks" aria-selected="false" data-v="risks">Risk heatmap</button>
+      <button role="tab" id="t-backlog" aria-controls="p-backlog" aria-selected="false" data-v="backlog">Backlog</button>
+    </div>
+    <span class="mono hint" id="hint">Drag cards between columns · changes save in your browser</span>
+  </div>
+
+  <section id="p-kanban" role="tabpanel" aria-labelledby="t-kanban" class="panel">
+    <div class="filters">
+      <label>Sprint <select id="fSprint"><option value="all">All sprints</option></select></label>
+      <label>Epic <select id="fEpic"><option value="all">All epics</option></select></label>
+      <label class="grow">Search <input id="fSearch" type="search" placeholder="RD-117, payments, LOTO…"></label>
+      <button class="btn ghost small" id="addBtn" type="button">+ Add story</button>
+      <button class="btn ghost small" id="resetBtn" type="button">Reset board</button>
+    </div>
+    <form id="addForm" class="card addform" hidden>
+      <label class="grow">Summary <input name="summary" required maxlength="90" placeholder="As a technician, I…"></label>
+      <label>Epic <select name="epic"></select></label>
+      <label>Points <select name="points"><option>1</option><option>2</option><option selected>3</option><option>5</option><option>8</option><option>13</option></select></label>
+      <button class="btn alt small" type="submit">Add to Backlog</button>
+    </form>
+    <div class="board" id="board"></div>
+  </section>
+
+  <section id="p-gantt" role="tabpanel" aria-labelledby="t-gantt" class="panel" hidden>
+    <div class="filters">
+      <div class="toggle" role="group" aria-label="Gantt detail" id="gDetail"><span class="ind" aria-hidden="true"></span><button aria-pressed="true" data-v="tasks">Tasks</button><button aria-pressed="false" data-v="phases">Phases</button></div>
+      <button class="chipbtn" id="cpBtn" type="button" aria-pressed="false">Highlight critical path</button>
+      <span class="legend"><i class="lg plan"></i>planned <i class="lg done"></i>done <i class="lg late"></i>behind <span class="dia">◆</span> gate <i class="lg today"></i>status date</span>
+    </div>
+    <div class="gantt-wrap card" id="gantt"></div>
+  </section>
+
+  <section id="p-risks" role="tabpanel" aria-labelledby="t-risks" class="panel" hidden>
+    <div class="risk-layout">
+      <div class="card">
+        <div class="filters" style="margin:0 0 14px">
+          <div class="toggle" role="group" aria-label="Risk status" id="rStatus"><span class="ind" aria-hidden="true"></span><button aria-pressed="true" data-v="Open">Open</button><button aria-pressed="false" data-v="all">All</button></div>
+          <button class="btn ghost small" id="rReset" type="button">Reset what-if</button>
+        </div>
+        <div class="heat big" id="heatT" role="grid" aria-label="Risk heatmap, probability by impact"></div>
+        <p class="mono" style="text-align:center;margin:8px 0 0">Impact → · ↑ Probability</p>
+      </div>
+      <div class="card bg-haze" id="rEdit" aria-live="polite"></div>
+    </div>
+    <div class="raci-wrap" style="margin-top:18px"><table id="riskTable" class="sortable"></table></div>
+  </section>
+
+  <section id="p-backlog" role="tabpanel" aria-labelledby="t-backlog" class="panel" hidden>
+    <div class="risk-layout">
+      <div class="card bg-lime"><p class="mono">Sprint 5 burndown (synthetic)</p><div id="burn"></div></div>
+      <div class="card"><p class="mono">Points by epic</p><div id="epicBars" class="bars" style="margin-top:12px"></div></div>
+    </div>
+    <div class="raci-wrap" style="margin-top:18px"><table id="backlogTable" class="sortable"></table></div>
+  </section>
+  <p class="src" style="margin:40px 0 80px">All tracker data is synthetic, generated by <code>scripts/build_data.py</code> for this case study. <a class="ul" href="./">← Back to the plan</a></p>
+</main>
+<div class="tip" id="tip" role="tooltip"></div>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="common.js" defer></script>
+<script src="tracker.js" defer></script>
+</body>
+</html>
