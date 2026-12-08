@@ -1,0 +1,36 @@
+key,summary,epic,epic_name,type,points,priority,sprint,status,assignee
+RD-101,Draft and sign project charter,PM,Programme mgmt,Task,3,Highest,1,Done,PM
+RD-102,Interview guide for factory owners (EN/KN),DIS,Discovery,Task,3,High,1,Done,Ops Lead
+RD-103,"Run 10 factory interviews, Phase 1-2",DIS,Discovery,Story,8,High,1,Done,Ops Lead
+RD-104,Stakeholder power/interest map,PM,Programme mgmt,Task,2,Medium,1,Done,PM
+RD-105,"As a PM, I see the median wait-to-technician baseline",DIS,Discovery,Story,5,Highest,2,Done,PM
+RD-106,Machine-category taxonomy (5 families),DIS,Discovery,Story,3,High,2,Done,Network Lead
+RD-107,Service blueprint: breakdown to closed job,APP,Dispatch platform,Story,8,High,2,Done,Tech Lead
+RD-108,"Run 20 more factory interviews, Phase 3-4",DIS,Discovery,Story,8,Medium,2,Done,Ops Lead
+RD-109,Rate card with 4-hour / next-day SLA tiers,DIS,Discovery,Story,5,Highest,3,Done,Finance
+RD-110,"As a supervisor, I book a technician on WhatsApp in under 60 seconds",APP,Dispatch platform,Story,13,Highest,3,Done,Tech Lead
+RD-111,Post technician openings at 4 ITIs + ex-OEM network,NET,Technician network,Task,5,High,3,Done,Network Lead
+RD-112,Missed-call booking fallback,APP,Dispatch platform,Story,5,Medium,3,Done,Tech Lead
+RD-113,Background + skill test for technicians,NET,Technician network,Story,8,Highest,4,Done,Network Lead
+RD-114,"As a dispatcher, I see open jobs and nearest free technician",APP,Dispatch platform,Story,13,Highest,4,Done,Tech Lead
+RD-115,Sign 6 spare-parts dealer MoUs,SPR,Spares & partners,Task,5,High,4,Done,Network Lead
+RD-116,Auto-suggest technician by skill + distance,APP,Dispatch platform,Story,8,Medium,4,In Review,Tech Lead
+RD-117,"As a technician, I close a job with photo proof + customer OTP",APP,Dispatch platform,Story,8,Highest,5,In Progress,Tech Lead
+RD-118,UPI payment link + GST invoice on job close,APP,Dispatch platform,Story,8,High,5,In Progress,Tech Lead
+RD-119,LOTO safety training for batch 2 (20 technicians),NET,Technician network,Task,5,Highest,5,In Progress,Safety Officer
+RD-120,Permit-to-work checklist inside job card,NET,Technician network,Story,3,High,5,Done,Safety Officer
+RD-121,Tool kits issued to 40 technicians,NET,Technician network,Task,3,High,5,Done,Finance
+RD-122,Zone rota for two staging hubs,OPS,Pilot ops,Story,3,Medium,5,To Do,Ops Lead
+RD-123,Stock fast-moving parts float,SPR,Spares & partners,Task,5,High,6,To Do,Finance
+RD-124,UAT scripts and sessions with 8 factories,OPS,Pilot ops,Story,8,Highest,6,To Do,Ops Lead
+RD-125,Onboard factories 31-60,OPS,Pilot ops,Story,8,High,6,To Do,Ops Lead
+RD-126,Soft-launch comms pack (EN/KN),OPS,Pilot ops,Task,3,Medium,6,Backlog,Ops Lead
+RD-127,OEM escalation matrix signed,SPR,Spares & partners,Task,3,Medium,6,Backlog,Network Lead
+RD-128,"As an ops lead, I see live SLA breaches on a dashboard",OPS,Pilot ops,Story,8,High,7,Backlog,Tech Lead
+RD-129,Extend coverage to Peenya Phase 3-4,OPS,Pilot ops,Story,8,High,7,Backlog,Ops Lead
+RD-130,7-day re-fix warranty workflow,OPS,Pilot ops,Story,5,Medium,7,Backlog,Ops Lead
+RD-131,AMC membership pricing (opportunity R14),EVAL,Evaluation,Spike,3,Low,7,Backlog,Finance
+RD-132,KPI evaluation vs baseline,EVAL,Evaluation,Story,5,Highest,8,Backlog,PM
+RD-133,Go/no-go business case for city-wide scale,EVAL,Evaluation,Story,8,Highest,8,Backlog,Finance
+RD-134,SOP pack + handover to business-as-usual team,EVAL,Evaluation,Task,5,High,8,Backlog,PM
+RD-135,Lessons-learned retrospective,PM,Programme mgmt,Task,2,Medium,8,Backlog,PM
