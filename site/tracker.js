@@ -108,7 +108,7 @@ const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } cat
       h += `<div class="ax">P${p}</div>`;
       for (let i = 1; i <= 5; i++) {
         const c = rs.filter((r) => r.probability === p && r.impact === i);
-        h += `<div class="cell ${RISK_CLASS(p * i)}" role="gridcell" aria-label="P${p} I${i}: ${c.length} risks">${c.map((r) => `<button type="button" class="rchip" data-id="${r.id}" aria-pressed="${r.id === sel}" style="view-transition-name:r-${r.id}">${r.id}${r.edited ? "*" : ""}</button>`).join("")}</div>`;
+        h += `<div class="cell ${RISK_CLASS(p * i)}" role="group" aria-label="P${p} I${i}: ${c.length} risks">${c.map((r) => `<button type="button" class="rchip" data-id="${r.id}" aria-pressed="${r.id === sel}" style="view-transition-name:r-${r.id}">${r.id}${r.edited ? "*" : ""}</button>`).join("")}</div>`;
       }
     }
     $("#heatT").innerHTML = h + `<div></div>` + [1, 2, 3, 4, 5].map((i) => `<div class="ax">I${i}</div>`).join("");

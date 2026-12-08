@@ -5,7 +5,7 @@
 ![Peenya RepairDesk showcase](docs/screenshots/showcase-desktop.png)
 
 ## Live demo
-**https://peenya-repair-desk-project-plan.vercel.app** (static site from `site/`, to be imported into Vercel)
+**https://peenya-repair-desk-project-plan.vercel.app** (static site served from `site/`)
 
 - Showcase: `/` (charter, scope, WBS, timeline, RACI, risks, budget/EVM, stakeholders, sprints, status)
 - Tracker: `/tracker.html` (Kanban, Gantt, risk heatmap, Jira-style backlog)

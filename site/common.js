@@ -97,12 +97,12 @@ function pillToggle(group, onChange, attr = "aria-pressed") {
 /* tooltip */
 function tipOn(html, ev) {
   const t = $("#tip"); if (!t) return;
-  t.innerHTML = html; t.classList.add("on");
+  t.innerHTML = html; t.classList.add("on"); t.removeAttribute("aria-hidden");
   const x = Math.min(window.innerWidth - t.offsetWidth - 12, ev.clientX + 14);
   const y = Math.min(window.innerHeight - t.offsetHeight - 12, ev.clientY + 14);
   t.style.left = x + "px"; t.style.top = y + "px";
 }
-function tipOff() { const t = $("#tip"); if (t) t.classList.remove("on"); }
+function tipOff() { const t = $("#tip"); if (t) { t.classList.remove("on"); t.setAttribute("aria-hidden", "true"); } }
 
 const RISK_CLASS = (s) => (s >= 15 ? "h-crit" : s >= 10 ? "h-high" : s >= 5 ? "h-med" : "h-low");
 const PHASE_COL = {};

@@ -169,7 +169,7 @@
       const bud = rows.reduce((s, t) => s + t.budget_inr, 0), ev = rows.reduce((s, t) => s + t.earned_value_inr, 0);
       return `<article class="card wbs-card lift reveal" style="--i:${i % 4};background:${p.colour}"><span class="tab mono">${p.id}.0</span><h3>${esc(p.name)}</h3>
         <ol>${rows.map((t) => `<li><span>${t.id} ${esc(t.name)}</span><span>${t.pct_complete}%</span></li>`).join("")}</ol>
-        <div class="prog" aria-label="${Math.round((ev / bud) * 100)}% earned"><i data-w="${((ev / bud) * 100).toFixed(0)}%"></i></div>
+        <div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.min(100, Math.round((ev / bud) * 100))}" aria-label="${Math.round((ev / bud) * 100)}% earned"><i data-w="${((ev / bud) * 100).toFixed(0)}%"></i></div>
         <p class="mono" style="margin:10px 0 0">${lakh(bud)} · ${Math.round((ev / bud) * 100)}% earned</p></article>`;
     }).join("")}</div>`;
   const wbsTree = () => `<pre class="wbs-tree reveal" tabindex="0">Peenya RepairDesk pilot  (BAC ${inr(E.BAC)})\n${phases.map((p, pi) => {
@@ -215,7 +215,7 @@
     h += `<div class="ax">P${p}</div>`;
     for (let i = 1; i <= 5; i++) {
       const rs = risks.filter((r) => r.probability === p && r.impact === i && r.status === "Open");
-      h += `<div class="cell ${RISK_CLASS(p * i)}" role="gridcell" aria-label="Probability ${p}, impact ${i}: ${rs.length} risks">${rs.map((r) => `<button type="button" class="rchip" data-id="${r.id}" aria-pressed="false">${r.id}</button>`).join("")}</div>`;
+      h += `<div class="cell ${RISK_CLASS(p * i)}" role="group" aria-label="Probability ${p}, impact ${i}: ${rs.length} risks">${rs.map((r) => `<button type="button" class="rchip" data-id="${r.id}" aria-pressed="false">${r.id}</button>`).join("")}</div>`;
     }
   }
   h += `<div></div>` + [1, 2, 3, 4, 5].map((i) => `<div class="ax">I${i}</div>`).join("");
